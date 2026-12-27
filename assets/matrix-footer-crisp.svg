@@ -7,16 +7,9 @@
       <stop offset="82%" stop-color="#5c0e22"/>
       <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
-    <filter id="footerGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
   <rect width="1100" height="88" fill="#000000"/>
   <rect x="0" y="2" width="1100" height="2" fill="url(#lineGrad)"/>
   <rect x="0" y="84" width="1100" height="2" fill="url(#lineGrad)"/>
-  <text x="550" y="52" text-anchor="middle" font-family="SF Mono, JetBrains Mono, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="4" fill="#d9264b" filter="url(#footerGlow)">EOF // VERIFY EVERYTHING · TRUST NOTHING</text>
+  <text x="550" y="52" text-anchor="middle" font-family="SF Mono, JetBrains Mono, Menlo, Consolas, monospace" font-size="23" font-weight="700" letter-spacing="4" fill="#e62950">EOF // VERIFY EVERYTHING · TRUST NOTHING</text>
 </svg>

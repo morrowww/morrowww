@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/arsenal-header-16.svg" alt="0x01 // SECURITY &amp; SYSTEMS ARSENAL" width="100%" /><br/>
+  <img src="assets/arsenal-header-crisp.svg" alt="0x01 // SECURITY &amp; SYSTEMS ARSENAL" width="100%" /><br/>
   <a href="https://github.com/morrowww/blackice-netwatch"><img src="assets/repo-blackice-netwatch.svg" alt="blackice-netwatch" width="100%" /></a><br/>
   <a href="https://github.com/morrowww/velvet-firewall"><img src="assets/repo-velvet-firewall.svg" alt="velvet-firewall" width="100%" /></a><br/>
   <a href="https://github.com/morrowww/phantom-cipher"><img src="assets/repo-phantom-cipher.svg" alt="phantom-cipher" width="100%" /></a><br/>
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ntd-header-16.svg" alt="NTD // NON-TECHNICAL DESCRIPTION" width="100%" /><br/>
+  <img src="assets/ntd-header-crisp.svg" alt="NTD // NON-TECHNICAL DESCRIPTION" width="100%" /><br/>
   <a href="https://github.com/morrowww/blackice-netwatch"><img src="assets/ntd-blackice-netwatch.svg" alt="NTD blackice-netwatch" width="100%" /></a><br/>
   <a href="https://github.com/morrowww/velvet-firewall"><img src="assets/ntd-velvet-firewall.svg" alt="NTD velvet-firewall" width="100%" /></a><br/>
   <a href="https://github.com/morrowww/phantom-cipher"><img src="assets/ntd-phantom-cipher.svg" alt="NTD phantom-cipher" width="100%" /></a><br/>
@@ -47,7 +47,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/arch-header-16.svg" alt="0x02 // ARCHITECTURE MATRIX" width="100%" /><br/>
+  <img src="assets/arch-header-crisp.svg" alt="0x02 // ARCHITECTURE MATRIX" width="100%" /><br/>
   <a href="https://github.com/morrowww/blackice-netwatch"><img src="assets/arch-row-blackice-netwatch.svg" alt="blackice-netwatch" width="100%" /></a><br/>
   <a href="https://github.com/morrowww/velvet-firewall"><img src="assets/arch-row-velvet-firewall.svg" alt="velvet-firewall" width="100%" /></a><br/>
   <a href="https://github.com/morrowww/shadow-siem"><img src="assets/arch-row-shadow-siem.svg" alt="shadow-siem" width="100%" /></a><br/>
@@ -83,5 +83,5 @@
 </details>
 
 <p align="center">
-  <img src="assets/matrix-footer.svg" alt="EOF // VERIFY EVERYTHING · TRUST NOTHING" width="100%" />
+  <img src="assets/matrix-footer-crisp.svg" alt="EOF // VERIFY EVERYTHING · TRUST NOTHING" width="100%" />
 </p>
