@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 107" width="1100" height="107" role="img" aria-label="NTD antigravity-macos-suite">
+  <rect width="1100" height="107" fill="#040102"/>
+  <line x1="1.5" y1="0" x2="1.5" y2="107" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1098.5" y1="0" x2="1098.5" y2="107" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1.5" y1="105.5" x2="1098.5" y2="105.5" stroke="#591124" stroke-width="1.5"/><path d="M16 85 L16 97 L30 97" fill="none" stroke="#d9264b" stroke-width="1.8"/><path d="M1084 85 L1084 97 L1070 97" fill="none" stroke="#d9264b" stroke-width="1.8"/>
+  <text x="36" y="23" font-family="SF Mono, JetBrains Mono, Menlo, monospace" font-size="13.5" font-weight="700" fill="#e02b50" text-decoration="underline">▸ antigravity-macos-suite</text>
+  <text x="1064" y="23" text-anchor="end" font-family="SF Mono, Menlo, monospace" font-size="11" font-weight="600" fill="#8f1e37">OPEN REPO ↗</text>
+  <text x="54" y="43" font-family="SF Mono, Menlo, monospace" font-size="12.6" fill="#f0f2f4">A minimal, two-faced desktop AI workspace—one side runs a heavy engineering agent for work, the</text>
+  <text x="54" y="62" font-family="SF Mono, Menlo, monospace" font-size="12.6" fill="#f0f2f4">other runs a fast conversational assistant for everyday chat—paired with a dark battery HUD and</text>
+  <text x="54" y="81" font-family="SF Mono, Menlo, monospace" font-size="12.6" fill="#f0f2f4">custom dock.</text>
+</svg>

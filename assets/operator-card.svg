@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 318" width="1100" height="318" role="img" aria-label="Operator Configuration">
+  <defs>
+    <pattern id="opScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#c41e3a" fill-opacity="0.03"/>
+    </pattern>
+  </defs>
+  <style>
+    .m { font-family: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; font-size: 14px; }
+    .hdr { fill: #d9264b; font-weight: 700; }
+    .txt { fill: #f4f6f8; font-weight: 400; }
+  </style>
+
+  <rect width="1100" height="318" fill="#000000"/>
+  <rect width="1100" height="318" fill="url(#opScan)"/>
+
+  <!-- Exact same burgundy/red outline & corner brackets as the postcard -->
+  <rect x="1.5" y="1.5" width="1097" height="315" fill="none" stroke="#591124" stroke-width="1.5"/>
+  <path d="M16 32 L16 16 L32 16" fill="none" stroke="#d9264b" stroke-opacity="0.85" stroke-width="1.8"/>
+  <path d="M1084 32 L1084 16 L1068 16" fill="none" stroke="#d9264b" stroke-opacity="0.85" stroke-width="1.8"/>
+  <path d="M16 286 L16 302 L32 302" fill="none" stroke="#d9264b" stroke-opacity="0.85" stroke-width="1.8"/>
+  <path d="M1084 286 L1084 302 L1068 302" fill="none" stroke="#d9264b" stroke-opacity="0.85" stroke-width="1.8"/>
+
+  <!-- Prompt & Header keys in blue, body text in crisp white -->
+  <text x="36" y="42" class="m"><tspan class="hdr">root@obsidian:~#</tspan><tspan class="txt"> cat /etc/profile.d/operator.conf</tspan></text>
+  <text x="36" y="72" class="m" xml:space="preserve"><tspan class="hdr">OPERATOR    =</tspan><tspan class="txt"> morrowww</tspan></text>
+  <text x="36" y="96" class="m" xml:space="preserve"><tspan class="hdr">DISCIPLINES =</tspan><tspan class="txt"> Network Threat Hunting · Applied Cryptography · SIEM/DFIR · AppSec SAST · Zero-Trust</tspan></text>
+
+  <text x="36" y="136" class="m hdr">[PLATFORMS]</text>
+  <text x="36" y="160" class="m txt">Linux is the only true operating system, for it alone grants you sovereignty without a warden;</text>
+  <text x="36" y="182" class="m txt">yet even the fiercest zealot may forgive a gilded cage when Apple Silicon turns raw power and</text>
+  <text x="36" y="204" class="m txt">efficiency into a heresy too good to refuse.</text>
+
+  <text x="36" y="244" class="m hdr">[ETHOS]</text>
+  <text x="36" y="268" class="m txt">People need space to form beliefs and change their minds before those thoughts are audited,</text>
+  <text x="36" y="290" class="m txt">scored, or monetized. Encryption and access control are a human right, not just compliance.</text>
+</svg>

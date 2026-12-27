@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 96" width="1100" height="96" role="img" aria-label="Architecture component grim-hex">
+  <defs>
+    <filter id="cGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1100" height="96" fill="#000000"/>
+  <line x1="1.5" y1="0" x2="1.5" y2="96" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1098.5" y1="0" x2="1098.5" y2="96" stroke="#591124" stroke-width="1.5"/>
+
+  <rect x="38" y="33.0" width="258" height="30" rx="3" fill="#0a0104" stroke="#7a162d" stroke-width="1.3"/>  <rect x="49" y="45.0" width="6" height="6" rx="1" fill="#d9264b"/>  <text x="64" y="52.0" font-family="SF Mono, JetBrains Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f2f4f6" text-decoration="underline">grim-hex</text>  <text x="285" y="51.5" text-anchor="end" font-family="SF Mono, Menlo, monospace" font-size="10.5" font-weight="700" fill="#d9264b">↗</text>  <circle cx="296" cy="48.0" r="2.4" fill="#d9264b"/>
+  <line x1="296" y1="48.0" x2="356" y2="48.0" stroke="#9e1936" stroke-width="1.5"/>  <circle cx="356" cy="48.0" r="2.0" fill="#d9264b"/>
+  <line x1="356" y1="0.0" x2="356" y2="96.0" stroke="#9e1936" stroke-width="1.5"/>
+  <line x1="810" y1="0.0" x2="810" y2="96.0" stroke="#9e1936" stroke-width="1.6"/>
+  <line x1="810" y1="48.0" x2="862" y2="48.0" stroke="#d9264b" stroke-width="1.8"/>  <polygon points="864,48.0 855,43.0 855,53.0" fill="#d9264b"/>  <rect x="864" y="8" width="198" height="80" rx="4" fill="#1a0309" stroke="#d9264b" stroke-width="2" filter="url(#cGlow)"/>  <rect x="869" y="13" width="188" height="70" rx="2" fill="none" stroke="#6e1428" stroke-width="1"/>  <text x="963.0" y="38" text-anchor="middle" font-family="SF Mono, JetBrains Mono, Menlo, monospace" font-size="16" font-weight="700" letter-spacing="2.2" fill="#e02b50">MORROWWW</text>  <line x1="892" y1="47" x2="1034" y2="47" stroke="#6e1428" stroke-width="1"/>  <text x="963.0" y="64" text-anchor="middle" font-family="SF Mono, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#f2f4f6">SECURITY</text>  <text x="963.0" y="78" text-anchor="middle" font-family="SF Mono, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#f2f4f6">STACK</text>
+</svg>

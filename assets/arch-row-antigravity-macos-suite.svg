@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 54" width="1100" height="54" role="img" aria-label="Architecture component antigravity-macos-suite">
+  <rect width="1100" height="54" fill="#000000"/>
+  <line x1="1.5" y1="0" x2="1.5" y2="54" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1098.5" y1="0" x2="1098.5" y2="54" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1.5" y1="52.5" x2="1098.5" y2="52.5" stroke="#591124" stroke-width="1.5"/>
+  <path d="M16 32 L16 44 L30 44" fill="none" stroke="#d9264b" stroke-width="1.8"/>
+  <path d="M1084 32 L1084 44 L1070 44" fill="none" stroke="#d9264b" stroke-width="1.8"/>
+  <line x1="24" y1="3" x2="794" y2="3" stroke="#22050d" stroke-width="1"/>
+  <rect x="38" y="7.0" width="258" height="30" rx="3" fill="#0a0104" stroke="#7a162d" stroke-width="1.3"/>  <rect x="49" y="19.0" width="6" height="6" rx="1" fill="#d9264b"/>  <text x="64" y="26.0" font-family="SF Mono, JetBrains Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f2f4f6" text-decoration="underline">antigravity-macos-suite</text>  <text x="285" y="25.5" text-anchor="end" font-family="SF Mono, Menlo, monospace" font-size="10.5" font-weight="700" fill="#d9264b">↗</text>  <circle cx="296" cy="22.0" r="2.4" fill="#d9264b"/>
+  <line x1="296" y1="22.0" x2="414" y2="22.0" stroke="#9e1936" stroke-width="1.5"/>  <polygon points="416,22.0 408,18.0 408,26.0" fill="#d9264b"/>
+  <rect x="416" y="5.0" width="334" height="34" rx="3" fill="#140308" stroke="#a81d3d" stroke-width="1.45"/>  <text x="583.0" y="26.0" text-anchor="middle" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#e03b5e">Operator Dual-Model Control Plane</text>  <circle cx="750" cy="22.0" r="2.4" fill="#d9264b"/>  <line x1="750" y1="22.0" x2="810" y2="22.0" stroke="#9e1936" stroke-width="1.5"/>  <circle cx="810" cy="22.0" r="2.2" fill="#d9264b"/>
+  <line x1="810" y1="0.0" x2="810" y2="22.0" stroke="#9e1936" stroke-width="1.6"/>
+</svg>
