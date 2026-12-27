@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 126" width="1100" height="126" role="img" aria-label="NTD betterprotoncalwidget">
+  <rect width="1100" height="126" fill="#000000"/>
+  <line x1="1.5" y1="0" x2="1.5" y2="126" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1098.5" y1="0" x2="1098.5" y2="126" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1.5" y1="124.5" x2="1098.5" y2="124.5" stroke="#591124" stroke-width="1.5"/><path d="M16 104 L16 116 L30 116" fill="none" stroke="#d9264b" stroke-width="1.8"/><path d="M1084 104 L1084 116 L1070 116" fill="none" stroke="#d9264b" stroke-width="1.8"/>
+  <text x="36" y="23" font-family="SF Mono, JetBrains Mono, Menlo, monospace" font-size="13.5" font-weight="700" fill="#e02b50" text-decoration="underline">▸ betterprotoncalwidget</text>
+  <text x="1064" y="23" text-anchor="end" font-family="SF Mono, Menlo, monospace" font-size="11" font-weight="600" fill="#8f1e37">OPEN REPO ↗</text>
+  <text x="54" y="43" font-family="SF Mono, Menlo, monospace" font-size="12.6" fill="#f0f2f4">A minimal, native iPhone Home Screen calendar widget for Proton Calendar via Scriptable—</text>
+  <text x="54" y="62" font-family="SF Mono, Menlo, monospace" font-size="12.6" fill="#f0f2f4">automatically adjusts to travel timezones, lets you tap any event for notes &amp; Google Maps,</text>
+  <text x="54" y="81" font-family="SF Mono, Menlo, monospace" font-size="12.6" fill="#f0f2f4">and works cleanly with iOS Lockdown Mode enabled.</text>
+</svg>
