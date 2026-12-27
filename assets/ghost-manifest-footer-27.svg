@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 40" width="1100" height="40" role="img" aria-label="END OF BLOOD TRAIL LEDGER">
+  <rect width="1100" height="40" fill="#000000"/>
+  <rect x="1.5" y="1.5" width="1097" height="37" fill="none" stroke="#591124" stroke-width="1.5"/>
+  <path d="M16 26 L16 32 L30 32" fill="none" stroke="#d9264b" stroke-opacity="0.85" stroke-width="1.6"/>
+  <path d="M1084 26 L1084 32 L1070 32" fill="none" stroke="#d9264b" stroke-opacity="0.85" stroke-width="1.6"/>
+  <text x="550" y="25" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="3" fill="#a82846">LEDGER SEALED  //  27 / 27 ENTRIES RECORDED  //  END OF BLOOD TRAIL</text>
+</svg>

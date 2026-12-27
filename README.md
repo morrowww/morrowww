@@ -67,5 +67,21 @@
 </p>
 
 <p align="center">
+  <img src="assets/ghost-manifest-key.svg" alt="0x03 // GHOST MANIFEST // BLOOD TRAIL" width="100%" /><br/>
+  <img src="assets/ghost-manifest-quote-27.svg" alt="Ghost Manifest Inscription" width="100%" /><br/>
+  <img src="assets/ghost-manifest-disclosure.svg" alt="Responsible Penetration Testing Disclosure Notice" width="100%" />
+</p>
+
+<details open>
+<summary><strong><code>[ SEALED BLOOD TRAIL — 27 ENTRIES · 2016–2026 ]</code></strong></summary>
+
+<p align="center">
+  <img src="assets/ghost-manifest-table.svg" alt="Ghost Manifest Entries 001-027" width="100%" /><br/>
+  <img src="assets/ghost-manifest-footer-27.svg" alt="LEDGER SEALED // END OF BLOOD TRAIL" width="100%" />
+</p>
+
+</details>
+
+<p align="center">
   <img src="assets/matrix-footer.svg" alt="EOF // VERIFY EVERYTHING · TRUST NOTHING" width="100%" />
 </p>

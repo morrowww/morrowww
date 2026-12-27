@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1640" width="1100" height="1640" role="img" aria-label="Ghost Manifest Blood Trail — 27 Entries">
+  <rect width="1100" height="1640" fill="#000000"/>
+  <rect x="2" y="2" width="1096" height="36" fill="#140308"/>
+  <line x1="2" y1="38" x2="1098" y2="38" stroke="#6e1428" stroke-width="1.3"/>
+  <text x="24" y="25" font-family="SF Mono, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#d9264b">ENTRY</text>
+  <text x="92" y="25" font-family="SF Mono, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#d9264b">ENTITY</text>
+  <text x="208" y="25" font-family="SF Mono, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#d9264b">YEAR</text>
+  <text x="272" y="25" font-family="SF Mono, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#d9264b">VECTOR CLASS</text>
+  <text x="536" y="25" font-family="SF Mono, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#d9264b">HISTORICAL ATTACK SUMMARY</text>
+  <rect x="2" y="44" width="1096" height="70" fill="#000000"/>
+  <line x1="16" y1="114" x2="1084" y2="114" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="66" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#001</text>
+  <text x="92" y="66" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚠᚢᚦ·ᚨᚱᚲ</text>
+  <text x="208" y="66" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2016</text>
+  <text x="272" y="66" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">OAuth Consent Spear-Phishing</text>
+  <text x="536" y="66" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Crafted third-party OAuth consent prompts obtained persistent mailbox</text>
+  <text x="536" y="82" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">read tokens without capturing plaintext passwords or triggering login</text>
+  <text x="536" y="98" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">alerts.</text>
+  <rect x="2" y="114" width="1096" height="54" fill="#050103"/>
+  <line x1="16" y1="168" x2="1084" y2="168" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="136" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#002</text>
+  <text x="92" y="136" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚷᚹᚺ·ᚾᛁᛃ</text>
+  <text x="208" y="136" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2016</text>
+  <text x="272" y="136" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Dirty COW Kernel Race</text>
+  <text x="272" y="152" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2016-5195)</text>
+  <text x="536" y="136" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">A Linux kernel race condition in copy-on-write memory handling allowed</text>
+  <text x="536" y="152" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">unprivileged local sessions to overwrite read-only root-owned binaries.</text>
+  <rect x="2" y="168" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="222" x2="1084" y2="222" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="190" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#003</text>
+  <text x="92" y="190" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛇᛈᛉ·ᛊᛏᛒ</text>
+  <text x="208" y="190" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2017</text>
+  <text x="272" y="190" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Apache Struts2 OGNL</text>
+  <text x="272" y="206" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2017-5638)</text>
+  <text x="536" y="190" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Malformed Content-Type headers in Jakarta multipart uploads triggered</text>
+  <text x="536" y="206" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">server-side OGNL expression evaluation on internet-facing web gateways.</text>
+  <rect x="2" y="222" width="1096" height="70" fill="#050103"/>
+  <line x1="16" y1="292" x2="1084" y2="292" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="244" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#004</text>
+  <text x="92" y="244" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛖᛗᛚ·ᛜᛞᛟ</text>
+  <text x="208" y="244" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2017</text>
+  <text x="272" y="244" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Public Cloud S3 Bucket ACL</text>
+  <text x="536" y="244" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Misconfigured cloud object-storage policies left unencrypted backup</text>
+  <text x="536" y="260" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">archives and internal service credentials readable to passive</text>
+  <text x="536" y="276" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">enumeration.</text>
+  <rect x="2" y="292" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="346" x2="1084" y2="346" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="314" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#005</text>
+  <text x="92" y="314" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚠᚹᛇ·ᚢᚺᛈ</text>
+  <text x="208" y="314" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2017</text>
+  <text x="272" y="314" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Signed Build-Pipeline Trojan</text>
+  <text x="536" y="314" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Compromised vendor build servers embedded a silent second-stage loader</text>
+  <text x="536" y="330" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">directly inside legitimately code-signed desktop utility releases.</text>
+  <rect x="2" y="346" width="1096" height="70" fill="#050103"/>
+  <line x1="16" y1="416" x2="1084" y2="416" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="368" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#006</text>
+  <text x="92" y="368" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚦᚾᛉ·ᚨᛁᛊ</text>
+  <text x="208" y="368" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2018</text>
+  <text x="272" y="368" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">BGP + Authoritative DNS Hijack</text>
+  <text x="536" y="368" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Rogue BGP route announcements diverted authoritative DNS traffic to</text>
+  <text x="536" y="384" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">intercept TLS-validated sessions before RPKI origin validation was</text>
+  <text x="536" y="400" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">enforced.</text>
+  <rect x="2" y="416" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="470" x2="1084" y2="470" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="438" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#007</text>
+  <text x="92" y="438" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚱᛃᛏ·ᚲᛇᛒ</text>
+  <text x="208" y="438" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2018</text>
+  <text x="272" y="438" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">npm Maintainer Takeover</text>
+  <text x="272" y="454" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(event-stream)</text>
+  <text x="536" y="438" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Social-engineered ownership transfer of a widely depended-upon open-</text>
+  <text x="536" y="454" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">source package slipped targeted code into downstream production builds.</text>
+  <rect x="2" y="470" width="1096" height="70" fill="#050103"/>
+  <line x1="16" y1="540" x2="1084" y2="540" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="492" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#008</text>
+  <text x="92" y="492" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚷᛈᛖ·ᚹᛉᛗ</text>
+  <text x="208" y="492" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2019</text>
+  <text x="272" y="492" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Cloud WAF SSRF to IMDSv1</text>
+  <text x="536" y="492" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">A misconfigured reverse-proxy WAF permitted SSRF queries against local</text>
+  <text x="536" y="508" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">cloud metadata (169.254.169.254) to harvest temporary IAM role</text>
+  <text x="536" y="524" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">credentials.</text>
+  <rect x="2" y="540" width="1096" height="70" fill="#000000"/>
+  <line x1="16" y1="610" x2="1084" y2="610" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="562" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#009</text>
+  <text x="92" y="562" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚺᛊᛚ·ᚾᛏᛜ</text>
+  <text x="208" y="562" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2019</text>
+  <text x="272" y="562" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Pulse Secure VPN Read</text>
+  <text x="272" y="578" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2019-11510)</text>
+  <text x="536" y="562" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Pre-authentication arbitrary file traversal on perimeter SSL-VPN</text>
+  <text x="536" y="578" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">appliances leaked plaintext session files and cached directory</text>
+  <text x="536" y="594" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">credentials.</text>
+  <rect x="2" y="610" width="1096" height="54" fill="#050103"/>
+  <line x1="16" y1="664" x2="1084" y2="664" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="632" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#010</text>
+  <text x="92" y="632" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛁᛒᛞ·ᛃᛖᛟ</text>
+  <text x="208" y="632" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2019</text>
+  <text x="272" y="632" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">FortiOS SSL-VPN Traversal</text>
+  <text x="272" y="648" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2018-13379)</text>
+  <text x="536" y="632" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Path traversal in the SSL-VPN web portal read unencrypted active session</text>
+  <text x="536" y="648" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">files directly from internet-facing edge gateways.</text>
+  <rect x="2" y="664" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="718" x2="1084" y2="718" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="686" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#011</text>
+  <text x="92" y="686" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛇᛗᚠ·ᛈᛚᚢ</text>
+  <text x="208" y="686" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2020</text>
+  <text x="272" y="686" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Citrix ADC Traversal</text>
+  <text x="272" y="702" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2019-19781)</text>
+  <text x="536" y="686" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Directory traversal on NetScaler edge gateways wrote attacker-controlled</text>
+  <text x="536" y="702" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Perl templates to disk for immediate pre-authentication code execution.</text>
+  <rect x="2" y="718" width="1096" height="54" fill="#050103"/>
+  <line x1="16" y1="772" x2="1084" y2="772" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="740" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#012</text>
+  <text x="92" y="740" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛉᛜᚦ·ᛊᛞᚨ</text>
+  <text x="208" y="740" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2020</text>
+  <text x="272" y="740" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">CI/CD Build Poisoning</text>
+  <text x="272" y="756" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(SUNBURST)</text>
+  <text x="536" y="740" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Intrusion into an enterprise CI/CD pipeline silently compiled a code-</text>
+  <text x="536" y="756" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">signed backdoor into official network-management software updates.</text>
+  <rect x="2" y="772" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="826" x2="1084" y2="826" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="794" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#013</text>
+  <text x="92" y="794" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛏᛟᚱ·ᛒᚠᚲ</text>
+  <text x="208" y="794" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2020</text>
+  <text x="272" y="794" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Golden SAML Token Forgery</text>
+  <text x="536" y="794" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Extraction of an on-premises ADFS token-signing private key enabled</text>
+  <text x="536" y="810" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">minting forged SAML assertions accepted by federated cloud SaaS tenants.</text>
+  <rect x="2" y="826" width="1096" height="54" fill="#050103"/>
+  <line x1="16" y1="880" x2="1084" y2="880" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="848" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#014</text>
+  <text x="92" y="848" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛖᚢᚷ·ᛗᚦᚹ</text>
+  <text x="208" y="848" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2021</text>
+  <text x="272" y="848" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Dependency Confusion Shadowing</text>
+  <text x="536" y="848" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Publishing higher-versioned public registry packages matching internal</text>
+  <text x="536" y="864" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">private library names hijacked automated developer and CI builds.</text>
+  <rect x="2" y="880" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="934" x2="1084" y2="934" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="902" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#015</text>
+  <text x="92" y="902" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛚᚨᚺ·ᛜᚱᚾ</text>
+  <text x="208" y="902" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2021</text>
+  <text x="272" y="902" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">ADCS ESC1 Certificate</text>
+  <text x="272" y="918" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Misconfig</text>
+  <text x="536" y="902" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Over-permissive Active Directory Certificate Services templates allowed</text>
+  <text x="536" y="918" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">low-privileged domain accounts to mint domain-admin client certificates.</text>
+  <rect x="2" y="934" width="1096" height="54" fill="#050103"/>
+  <line x1="16" y1="988" x2="1084" y2="988" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="956" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#016</text>
+  <text x="92" y="956" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛞᚲᛁ·ᛟᚷᛃ</text>
+  <text x="208" y="956" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2021</text>
+  <text x="272" y="956" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Log4Shell JNDI RCE</text>
+  <text x="272" y="972" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2021-44228)</text>
+  <text x="536" y="956" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Unsanitized JNDI lookup expansion inside Apache Log4j2 log fields caused</text>
+  <text x="536" y="972" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">internet-facing Java services to fetch remote classes on demand.</text>
+  <rect x="2" y="988" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="1042" x2="1084" y2="1042" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1010" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#017</text>
+  <text x="92" y="1010" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚠᚺᛉ·ᚢᚾᛊ</text>
+  <text x="208" y="1010" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2022</text>
+  <text x="272" y="1010" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Stolen Third-Party OAuth</text>
+  <text x="272" y="1026" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Tokens</text>
+  <text x="536" y="1010" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Compromised OAuth integration tokens held by an external CI/PaaS vendor</text>
+  <text x="536" y="1026" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">were used to enumerate and clone private customer source repositories.</text>
+  <rect x="2" y="1042" width="1096" height="70" fill="#050103"/>
+  <line x1="16" y1="1112" x2="1084" y2="1112" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1064" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#018</text>
+  <text x="92" y="1064" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚦᛁᛏ·ᚨᛃᛒ</text>
+  <text x="208" y="1064" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2022</text>
+  <text x="272" y="1064" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">MFA Push-Fatigue &amp; PAM Script</text>
+  <text x="272" y="1080" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Leak</text>
+  <text x="536" y="1064" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Repeated MFA push prompts induced approval of an unauthorized VPN</text>
+  <text x="536" y="1080" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">session, exposing hardcoded privileged-access credentials in internal</text>
+  <text x="536" y="1096" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">scripts.</text>
+  <rect x="2" y="1112" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="1166" x2="1084" y2="1166" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1134" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#019</text>
+  <text x="92" y="1134" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚱᛇᛖ·ᚲᛈᛗ</text>
+  <text x="208" y="1134" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2023</text>
+  <text x="272" y="1134" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Crash-Dump Signing-Key Forgery</text>
+  <text x="536" y="1134" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">An enterprise signing key inadvertently captured inside a Windows crash</text>
+  <text x="536" y="1150" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">dump was exfiltrated and used to forge valid cloud mail access tokens.</text>
+  <rect x="2" y="1166" width="1096" height="54" fill="#050103"/>
+  <line x1="16" y1="1220" x2="1084" y2="1220" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1188" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#020</text>
+  <text x="92" y="1188" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚷᛉᛚ·ᚹᛊᛜ</text>
+  <text x="208" y="1188" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2023</text>
+  <text x="272" y="1188" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Citrix Bleed Memory Leak</text>
+  <text x="272" y="1204" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2023-4966)</text>
+  <text x="536" y="1188" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">An HTTP Host-header buffer over-read on NetScaler edge appliances leaked</text>
+  <text x="536" y="1204" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">raw memory containing live authenticated user session cookies.</text>
+  <rect x="2" y="1220" width="1096" height="70" fill="#000000"/>
+  <line x1="16" y1="1290" x2="1084" y2="1290" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1242" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#021</text>
+  <text x="92" y="1242" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᚺᛏᛞ·ᚾᛒᛟ</text>
+  <text x="208" y="1242" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2023</text>
+  <text x="272" y="1242" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Support-Case HAR Token</text>
+  <text x="272" y="1258" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Exposure</text>
+  <text x="536" y="1242" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Diagnostic browser HAR captures uploaded to an identity provider&#x27;s</text>
+  <text x="536" y="1258" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">support portal contained unredacted bearer cookies enabling tenant</text>
+  <text x="536" y="1274" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">takeover.</text>
+  <rect x="2" y="1290" width="1096" height="54" fill="#050103"/>
+  <line x1="16" y1="1344" x2="1084" y2="1344" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1312" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#022</text>
+  <text x="92" y="1312" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛁᛖᚠ·ᛃᛗᚢ</text>
+  <text x="208" y="1312" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2024</text>
+  <text x="272" y="1312" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Ivanti VPN Auth+RCE Chain</text>
+  <text x="272" y="1328" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2024-21887)</text>
+  <text x="536" y="1312" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Path-normalization authentication bypass chained with command injection</text>
+  <text x="536" y="1328" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">compromised perimeter SSL-VPN gateways and evaded integrity checks.</text>
+  <rect x="2" y="1344" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="1398" x2="1084" y2="1398" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1366" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#023</text>
+  <text x="92" y="1366" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛇᛚᚦ·ᛈᛜᚨ</text>
+  <text x="208" y="1366" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2024</text>
+  <text x="272" y="1366" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">XZ Utils Tarball Backdoor</text>
+  <text x="272" y="1382" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2024-3094)</text>
+  <text x="536" y="1366" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Multi-year open-source maintainer subversion embedded an obfuscated</text>
+  <text x="536" y="1382" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">linker hook inside release tarballs targeting sshd authentication paths.</text>
+  <rect x="2" y="1398" width="1096" height="54" fill="#050103"/>
+  <line x1="16" y1="1452" x2="1084" y2="1452" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1420" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#024</text>
+  <text x="92" y="1420" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛉᛞᚱ·ᛊᛟᚲ</text>
+  <text x="208" y="1420" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2025</text>
+  <text x="272" y="1420" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">GitHub Action Tag Hijack</text>
+  <text x="272" y="1436" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2025-30066)</text>
+  <text x="536" y="1420" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Retroactively repointing mutable version tags on a widely used CI action</text>
+  <text x="536" y="1436" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">injected a memory-scraping step that leaked workflow secrets to logs.</text>
+  <rect x="2" y="1452" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="1506" x2="1084" y2="1506" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1474" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#025</text>
+  <text x="92" y="1474" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛏᚠᚷ·ᛒᚢᚹ</text>
+  <text x="208" y="1474" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2025</text>
+  <text x="272" y="1474" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Next.js Middleware Bypass</text>
+  <text x="272" y="1490" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">(CVE-2025-29927)</text>
+  <text x="536" y="1474" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Supplying a forged internal x-middleware-subrequest header caused</text>
+  <text x="536" y="1490" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Next.js apps to bypass edge authentication and authorization middleware.</text>
+  <rect x="2" y="1506" width="1096" height="70" fill="#050103"/>
+  <line x1="16" y1="1576" x2="1084" y2="1576" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1528" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#026</text>
+  <text x="92" y="1528" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛖᚦᚺ·ᛗᚨᚾ</text>
+  <text x="208" y="1528" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2026</text>
+  <text x="272" y="1528" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Cross-Tenant MCP Tool</text>
+  <text x="272" y="1544" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Confusion</text>
+  <text x="536" y="1528" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Confused-deputy authorization across federated AI tool connectors</text>
+  <text x="536" y="1544" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">allowed untrusted context to invoke privileged actions across tenant</text>
+  <text x="536" y="1560" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">seams.</text>
+  <rect x="2" y="1576" width="1096" height="54" fill="#000000"/>
+  <line x1="16" y1="1630" x2="1084" y2="1630" stroke="#26060f" stroke-width="1"/>
+  <text x="24" y="1598" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="700" fill="#a82846">#027</text>
+  <text x="92" y="1598" font-family="SF Mono, Menlo, sans-serif" font-size="13.5" font-weight="700" fill="#e02b50">ᛚᚱᛁ·ᛜᚲᛃ</text>
+  <text x="208" y="1598" font-family="SF Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#c93252">2026</text>
+  <text x="272" y="1598" font-family="SF Mono, Menlo, monospace" font-size="11.8" font-weight="700" fill="#ffffff">Shadow-API mTLS Policy Bypass</text>
+  <text x="536" y="1598" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">Undocumented legacy REST endpoints exposed outside the primary API</text>
+  <text x="536" y="1614" font-family="SF Mono, Menlo, monospace" font-size="11.5" fill="#e2e4e8">gateway bypassed continuous Zero-Trust mTLS and ABAC enforcement.</text>
+  <line x1="1.5" y1="0" x2="1.5" y2="1640" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1098.5" y1="0" x2="1098.5" y2="1640" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1.5" y1="1.5" x2="1098.5" y2="1.5" stroke="#591124" stroke-width="1.5"/>
+  <line x1="1.5" y1="1638.5" x2="1098.5" y2="1638.5" stroke="#591124" stroke-width="1.5"/>
+</svg>
