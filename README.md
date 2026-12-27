@@ -69,7 +69,7 @@
 <p align="center">
   <img src="assets/ghost-manifest-key.svg" alt="0x03 // GHOST MANIFEST // BLOOD TRAIL" width="100%" /><br/>
   <img src="assets/ghost-manifest-quote-27.svg" alt="Ghost Manifest Inscription" width="100%" /><br/>
-  <a href="https://www.justice.gov/archives/opa/pr/department-justice-announces-new-policy-charging-cases-under-computer-fraud-and-abuse-act"><img src="assets/ghost-manifest-disclosure-v2.svg" alt="Authorized Penetration Testing and Vulnerability Disclosure Notice" width="100%" /></a>
+  <a href="https://www.justice.gov/archives/opa/pr/department-justice-announces-new-policy-charging-cases-under-computer-fraud-and-abuse-act" target="_blank" rel="noopener noreferrer"><img src="assets/ghost-manifest-disclosure-v2.svg" alt="Authorized Penetration Testing and Vulnerability Disclosure Notice" width="100%" /></a>
 </p>
 
 <details open>
